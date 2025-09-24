@@ -38,4 +38,5 @@ This project implements a relational database schema for a Library Management Sy
 4. Use `USE LibraryDB;` before adding or viewing data.
 
 ## Example: Adding a Loan Record
-
+INSERT INTO loans (book_id, member_id, loan_date)
+VALUES (1, 1, '2025-09-24');
